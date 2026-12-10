@@ -1,3 +1,32 @@
+## diagnostics (lyrical) - 4.4.7-2
+
+The packages in the `diagnostics` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --rosdistro lyrical --override-release-repository-push-url git@github.com:tgenovese/diagnostics-release.git diagnostics` on `Thu, 10 Dec 2026 13:41:40 -0000`
+
+These packages were released:
+- `diagnostic_aggregator`
+- `diagnostic_common_diagnostics`
+- `diagnostic_remote_logging`
+- `diagnostic_updater`
+- `diagnostics`
+- `self_test`
+
+Version of package(s) in repository `diagnostics`:
+
+- upstream repository: https://github.com/ros/diagnostics.git
+- release repository: https://github.com/tgenovese/diagnostics-release.git
+- rosdistro version: `4.4.7-1`
+- old version: `4.4.7-1`
+- new version: `4.4.7-2`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## diagnostics (jazzy) - 4.2.7-2
 
 The packages in the `diagnostics` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release --rosdistro jazzy --override-release-repository-push-url git@github.com:tgenovese/diagnostics-release.git diagnostics` on `Wed, 08 Jul 2026 17:34:50 -0000`
